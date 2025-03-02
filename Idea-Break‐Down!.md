@@ -16,14 +16,19 @@ Also, we need to add new features like building documentation and automating rel
 3. What else can I add to this flow to follow best practices?  
 
 
-### Answers which I can get and collected..
-1. GitHub Actions has many advanatages be it in
-   - ofc Integration as it is natively integrate with github(no web hooks required)
-   - maintainence is not needed as jenikins as jenkins we need to maintatin agent nodes.. etc
-   - coming to configuration yaml of github actions is easy and more readable and maintable than groovy based pipelines
-   - Most importatn will be runnerrs github has inbuilt runner but we require agents in jenkins
-   - SCalabilty i jenikins to scale we need multiple agents.
+### Answers I Found and Collected  
 
-Resources Referred:
+1. **Why GitHub Actions?**  
 
+   - **Seamless Integration**: Since GitHub Actions is built into GitHub, no need for webhooks.  
+   - **Less Maintenance**: Unlike Jenkins, there’s no need to manage agent nodes.  
+   - **Easier Configuration**: GitHub Actions uses YAML, which is more readable and maintainable than Jenkins’ Groovy-based pipelines.  
+   - **Built-in Runners**: GitHub provides its own runners, while Jenkins requires setting up agents.  
+   - **Better Scalability**: Scaling Jenkins requires multiple agents, whereas GitHub Actions handles it more smoothly.  
+
+### Resources Referred:  
+
+- [Official Docs: Migrating from Jenkins to GitHub Actions](https://docs.github.com/en/actions/migrating-to-github-actions/manually-migrating-to-github-actions/migrating-from-jenkins-to-github-actions)  
+- [A real migration case study on Medium](https://medium.com/@yarindeoh/a-journey-for-migrating-jenkins-to-github-actions-4fc635f541d4)  
+- [Reddit Discussion: Why switch from Jenkins to GitHub Actions?(A friendly Debate)](https://www.reddit.com/r/devops/comments/vkvrjn/why_migrate_to_github_from_jenkins/?rdt=38609)  
 
